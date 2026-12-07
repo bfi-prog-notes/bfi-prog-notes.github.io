@@ -1,3 +1,14 @@
+---
+layout: post
+title: Rosa Luxemburg
+published: true
+date: 2026-12-05
+readtime: true
+categories: ['Artificial Eye and Curzon']
+tags: [Biopic, Drama]
+metadata: 'West Germany 1986, 122 mins<br> Director: Margarethe Von Trotta'
+pdf: '2026-12-05-rosa-luxemburg.pdf'
+---
 
 Margarethe Von Trotta took on this project after Rainer Werner Fassbinder’s death. In doing so, she made it very much her own. At the 1986 Cannes Film Festival, Barbara Sukowa won the Best Actress Award for her impassioned performance, playing the famous revolutionary and pacifist. The film explores Luxemburg’s life, experiences in prison and the struggles she faced with more timid German socialist colleagues in the years before the First World War, leading up to her murder in 1919.
 
@@ -13,6 +24,27 @@ Yet there is more to _Rosa Luxemburg_ than this. Maybe because its subject matte
 Von Trotta’s feminist approach to her subject gives rise to further paradoxes. While reclaiming Rosa Luxemburg from the margins of history and celebrating her extraordinary achievements, the film is bound to recognise that Rosa herself dismissed ‘the woman question’, believing that when socialism had won, all oppression would automatically cease. Nevertheless, von Trotta attempts to draw lessons for feminism today from Rosa’s unswerving internationalism and her resistance to militarism. Through such paradoxes, _Rosa Luxemburg_ raises important questions about how women’s contribution to world history should be represented.  
 **Pam Cook, _Monthly Film Bulletin_, August 1986**
 <br><br><br>
+
+**SIGHT AND SOUND**<br>
+Never miss an issue with _Sight and Sound_, the BFI’s internationally renowned film magazine. Subscribe from just £25*<br>
+*Price based on a 6-month print subscription (UK only). More info: [**sightandsoundsubs.bfi.org.uk**](https://sightandsoundsubs.bfi.org.uk/subscribe)
+
+<img style="float: left;" src="/img/sight-and-sound.jpg" width="40%" height="40%"><br><br><br><br><br><br><br><br>
+
+**BFI SOUTHBANK**  
+Welcome to the home of great film and TV, with three cinemas and a studio, a world-class library, regular exhibitions and a pioneering Mediatheque with 1000s of free titles for you to explore. Browse special-edition merchandise in the BFI Shop.We&#39;re also pleased to offer you a unique new space, the BFI Riverfront – with unrivalled riverside views of Waterloo Bridge and beyond, a delicious seasonal menu, plus a stylish balcony bar for cocktails or special events. Come and enjoy a pre-cinema dinner or a drink on the balcony as the sun goes down.  
+
+**BFI PLAYER**  
+ We are always open online on BFI Player where you can watch the best new, cult &amp; classic cinema on demand. Showcasing hand-picked landmark British and independent titles, films are available to watch in three distinct ways: Subscription, Rentals &amp; Free to view.  
+
+See something different today on [**player.bfi.org.uk**](https://player.bfi.org.uk)  
+
+Join the BFI mailing list for regular programme updates. Not yet registered? Create a new account at [**www.bfi.org.uk/signup**](http://www.bfi.org.uk/signup)
+
+**Programme notes and credits compiled by Sight and Sound and the BFI Documentation Unit  
+Notes may be edited or abridged  
+Questions/comments? Contact the Programme Notes team by [email](mailto: prognotes@bfi.org.uk)**
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTE3MTc5MDU2OTFdfQ==
 -->
