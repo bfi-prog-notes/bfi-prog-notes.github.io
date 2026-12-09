@@ -1,6 +1,16 @@
+---
+layout: post
+title: The Front Page
+published: true
+date: 2026-12-08
+readtime: true
+categories: ['Almost Perfect<br>The Films of Billy Wilder']
+tags: [Comedy]
+metadata: 'USA 1974, 105 mins<br> Director: Billy Wilder'
+pdf: '2026-12-08-front-page.pdf'
+---
 
-Billy Wilder quit his newspaper job for the movies in 1928, the same year that reporter Hildy Johnson first vented his ambivalent feelings about journalism in Ben Hecht and Charles MacArthur’s raucously cynical play _The Front Page_.  
-46 years later, Wilder is back in the press room, directing the third screen version of the play, with Jack Lemmon playing Hildy and Walter Matthau as the ruthless Chicago managing editor Walter Burns, who is described in the screenplay as operating ‘in the great tradition of Machiavelli, Rasputin and Count Dracula.’
+Billy Wilder quit his newspaper job for the movies in 1928, the same year that reporter Hildy Johnson first vented his ambivalent feelings about journalism in Ben Hecht and Charles MacArthur’s raucously cynical play _The Front Page_.  46 years later, Wilder is back in the press room, directing the third screen version of the play, with Jack Lemmon playing Hildy and Walter Matthau as the ruthless Chicago managing editor Walter Burns, who is described in the screenplay as operating ‘in the great tradition of Machiavelli, Rasputin and Count Dracula.’
 
 A perpetual motion machine, his language as salty as that of the characters in the story, Wilder spews out a barrage of quips and insults, his thick Viennese accent filtered through a mouthful of gum now that he is off cigarettes. During a brief pause for lighting on the _Front Page_ set at Universal, I asked Wilder if any of his own newspaper experience will be reflected in the film. His eyebrows arched in mock surprise: ‘Hardly. It would be very censorable even today.’
 
@@ -19,6 +29,30 @@ I mentioned Wilder’s mentor, Ernst Lubitsch, and asked if he thinks it’s pos
 In doing _The Front Page_, Wilder said that he is trying to be ‘as subtle and elegant as possible.’ Will the time come when the audience may once again be willing to accept the Lubitsch style? ‘No less a director than Ingmar Bergman plans to do _The Merry Widow_; let’s wait and see.’ But in the meantime what is Wilder to do? He shrugged, ‘You are not going to buck audiences at two or three million a clip. What good is it being a marvellous composer of polkas if nobody dances the polka any more?’  
 **Joseph McBride, _Sight and Sound_, Autumn 1974**
 <br><br><br>
+
+**SIGHT AND SOUND**<br>
+Never miss an issue with _Sight and Sound_, the BFI’s internationally renowned film magazine. Subscribe from just £25*<br>
+*Price based on a 6-month print subscription (UK only). More info: [**sightandsoundsubs.bfi.org.uk**](https://sightandsoundsubs.bfi.org.uk/subscribe)
+
+<img style="float: left;" src="/img/sight-and-sound.jpg" width="40%" height="40%"><br><br><br><br><br><br><br><br>
+
+**BFI SOUTHBANK**  
+Welcome to the home of great film and TV, with three cinemas and a studio, a world-class library, regular exhibitions and a pioneering Mediatheque with 1000s of free titles for you to explore. Browse special-edition merchandise in the BFI Shop.We&#39;re also pleased to offer you a unique new space, the BFI Riverfront – with unrivalled riverside views of Waterloo Bridge and beyond, a delicious seasonal menu, plus a stylish balcony bar for cocktails or special events. Come and enjoy a pre-cinema dinner or a drink on the balcony as the sun goes down.  
+
+**BECOME A BFI MEMBER**  
+Enjoy a great package of film benefits including priority booking at BFI Southbank and BFI Festivals. Join today at [**bfi.org.uk/join**](http://www.bfi.org.uk/join)  
+
+**BFI PLAYER**  
+ We are always open online on BFI Player where you can watch the best new, cult &amp; classic cinema on demand. Showcasing hand-picked landmark British and independent titles, films are available to watch in three distinct ways: Subscription, Rentals &amp; Free to view.  
+
+See something different today on [**player.bfi.org.uk**](https://player.bfi.org.uk)  
+
+Join the BFI mailing list for regular programme updates. Not yet registered? Create a new account at [**www.bfi.org.uk/signup**](http://www.bfi.org.uk/signup)
+
+**Programme notes and credits compiled by Sight and Sound and the BFI Documentation Unit  
+Notes may be edited or abridged  
+Questions/comments? Contact the Programme Notes team by [email](mailto: prognotes@bfi.org.uk)**
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTIxMDcxMTEyNjRdfQ==
 -->
