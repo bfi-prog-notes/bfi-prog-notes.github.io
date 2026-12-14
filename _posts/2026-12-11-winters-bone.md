@@ -1,3 +1,14 @@
+---
+layout: post
+title: Winter's Bone
+published: true
+date: 2026-12-11
+readtime: true
+categories: ['Big Screen Classics']
+tags: [Drama]
+metadata: 'USA 2010, 100 mins<br> Director: Debra Granik'
+pdf: '2026-12-11-winters-bone.pdf'
+---
 
 Rising out of the bleak ground of southern Missouri, east of Nashville and north of Arkansas, the Ozark Mountains are home to some of the most poverty-stricken and forgotten communities in the US, places now ravaged by crystal-meth addiction and derided by many as ‘hillbilly’ territory. It’s among these mountains that Debra Granik’s second feature _Winter’s Bone_ is set. Based on an acclaimed novel by Ozarks resident Daniel Woodrell (author of _Woe to Live On_, the source novel for Ang Lee’s Missouri-set American Civil War saga _Ride with the Devil_), the film is as much a stylised backwoods _noir_ as a realist portrayal of a little-known pocket of the American underclass. It follows 17-year-old Ree (Jennifer Lawrence), who lives in a clapboard house high in the mountains with her two younger siblings and mentally troubled mother. Her meth-addicted father Jessop has long been absent, but when a local sheriff stops by to tell her that the family house is at risk after Jessop put it up as bond for his bail, Ree is forced to go from house to house in the local community trying to find out what has happened to him.
 
@@ -16,6 +27,30 @@ Granik’s film never flinches from depicting the harsh realities of lives lived
 ‘We had dues to pay’ says Granik. ‘If we were going to show difficult parts of Ozarks culture – and meth is a big thing – we felt we should show the positive side of the culture. An Ozarks woman who was kind of a local spokesperson would say to me that there’s a difference between poverty and impoverishment. Poverty is a financial status. Impoverishment is multivalent – it means lots of things are lacking that bring life to a level that isn’t sustainable. The Ozarks are not lacking in history and heritage that people feel very proud about and a strong self-reliance.’  
 **James Bell, _Sight and Sound_, October 2010**
 <br><br><br>
+
+**SIGHT AND SOUND**<br>
+Never miss an issue with _Sight and Sound_, the BFI’s internationally renowned film magazine. Subscribe from just £25*<br>
+*Price based on a 6-month print subscription (UK only). More info: [**sightandsoundsubs.bfi.org.uk**](https://sightandsoundsubs.bfi.org.uk/subscribe)
+
+<img style="float: left;" src="/img/sight-and-sound.jpg" width="40%" height="40%"><br><br><br><br><br><br><br><br>
+
+**BFI SOUTHBANK**  
+Welcome to the home of great film and TV, with three cinemas and a studio, a world-class library, regular exhibitions and a pioneering Mediatheque with 1000s of free titles for you to explore. Browse special-edition merchandise in the BFI Shop.We&#39;re also pleased to offer you a unique new space, the BFI Riverfront – with unrivalled riverside views of Waterloo Bridge and beyond, a delicious seasonal menu, plus a stylish balcony bar for cocktails or special events. Come and enjoy a pre-cinema dinner or a drink on the balcony as the sun goes down.  
+
+**BECOME A BFI MEMBER**  
+Enjoy a great package of film benefits including priority booking at BFI Southbank and BFI Festivals. Join today at [**bfi.org.uk/join**](http://www.bfi.org.uk/join)  
+
+**BFI PLAYER**  
+ We are always open online on BFI Player where you can watch the best new, cult &amp; classic cinema on demand. Showcasing hand-picked landmark British and independent titles, films are available to watch in three distinct ways: Subscription, Rentals &amp; Free to view.  
+
+See something different today on [**player.bfi.org.uk**](https://player.bfi.org.uk)  
+
+Join the BFI mailing list for regular programme updates. Not yet registered? Create a new account at [**www.bfi.org.uk/signup**](http://www.bfi.org.uk/signup)
+
+**Programme notes and credits compiled by Sight and Sound and the BFI Documentation Unit  
+Notes may be edited or abridged  
+Questions/comments? Contact the Programme Notes team by [email](mailto: prognotes@bfi.org.uk)**
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbMTYzMzkzNjUyNF19
 -->
