@@ -1,3 +1,14 @@
+---
+layout: post
+title: Kabhi Kabhie
+published: true
+date: 2026-12-12
+readtime: true
+categories: ['Film Wallahs']
+tags: [Romance, Musical]
+metadata: 'India 1976, 178 mins<br> Director: Yash Chopra'
+pdf: '2026-12-12-kabhi-kabhie.pdf'
+---
 
 _Kabhi Kabhie_ was released 27 February, 1976. Yash had some problems in casting the female roles. It was unusual at the time for married women to work in films, as critics noticed when previewing the film. According to Yash: ‘I had never worked with Waheeda, although I was very fond of her as an artist. Although she was married, she agreed to do it. I signed Raakhee, even though she was also married. Everything was ready, then Gulzar [her husband] called me a week before saying we shouldn’t take her. I said, ‘I think she’s the most beautiful, a poet’s dream.’ I was very tense. Gulzar let her go. She can’t give up working in films.’
 
@@ -14,6 +25,27 @@ _Kabhi Kabhie_ is not only one of Yash Chopra’s personal favourites, but also 
 The reviewers picked up on the film’s unusual characteristics. One reports that the film treats love: ‘not in one narrow sense but in several of its stages and shades. This is what makes the film off-beat, while being lavish and star-packed and puts it on a level higher than many of the love stories done before by other film-makers in the same genre. It does require some courage and conviction to make an expensive film entirely round the emotional interplay of characters in different age groups.’ The script was praised in particular for showing love at all difference stages of life, noting in particular: ‘The film-maker shows a rare spirit in not using the stars in their popular images but rather as artistes etching realistic characters. The players, also deserve a lot of kudos for this, like Shashi Kapoor and Amitabh Bachchan playing superbly in most parts as greying old men, with grown-up children. The same applies to Waheeda, Raakhee, Simi as graceful mothers. The young ones, on the contrary, cut a rather sorry figure near them.’  
 **Rachel Dwyer, _BFI World Directors: Yash Chopra_ (BFI Publishing, 2002)**
 <br><br><br>
+
+**SIGHT AND SOUND**<br>
+Never miss an issue with _Sight and Sound_, the BFI’s internationally renowned film magazine. Subscribe from just £25*<br>
+*Price based on a 6-month print subscription (UK only). More info: [**sightandsoundsubs.bfi.org.uk**](https://sightandsoundsubs.bfi.org.uk/subscribe)
+
+<img style="float: left;" src="/img/sight-and-sound.jpg" width="40%" height="40%"><br><br><br><br><br><br><br><br>
+
+**BFI SOUTHBANK**  
+Welcome to the home of great film and TV, with three cinemas and a studio, a world-class library, regular exhibitions and a pioneering Mediatheque with 1000s of free titles for you to explore. Browse special-edition merchandise in the BFI Shop.We&#39;re also pleased to offer you a unique new space, the BFI Riverfront – with unrivalled riverside views of Waterloo Bridge and beyond, a delicious seasonal menu, plus a stylish balcony bar for cocktails or special events. Come and enjoy a pre-cinema dinner or a drink on the balcony as the sun goes down.  
+
+**BFI PLAYER**  
+ We are always open online on BFI Player where you can watch the best new, cult &amp; classic cinema on demand. Showcasing hand-picked landmark British and independent titles, films are available to watch in three distinct ways: Subscription, Rentals &amp; Free to view.  
+
+See something different today on [**player.bfi.org.uk**](https://player.bfi.org.uk)  
+
+Join the BFI mailing list for regular programme updates. Not yet registered? Create a new account at [**www.bfi.org.uk/signup**](http://www.bfi.org.uk/signup)
+
+**Programme notes and credits compiled by Sight and Sound and the BFI Documentation Unit  
+Notes may be edited or abridged  
+Questions/comments? Contact the Programme Notes team by [email](mailto: prognotes@bfi.org.uk)**
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTE1MzE3NDExMDRdfQ==
 -->
