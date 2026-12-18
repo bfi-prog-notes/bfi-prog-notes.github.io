@@ -1,3 +1,14 @@
+---
+layout: post
+title: The Great Beauty
+published: true
+date: 2026-12-19
+readtime: true
+categories: ['Artificial Eye and Curzon']
+tags: [Drama]
+metadata: 'Italy-France 2013, 141 mins<br> Director: Paolo Sorrentino'
+pdf: '2026-12-19-great-beauty.pdf'
+---
 
 Set in the shimmering grandeur of Rome, _The Great Beauty_ is Paolo Sorrentino’s most ambitious film to date. The story, co-written with Umberto Contarello, who also worked on Sorrentino’s _This Must Be the Place_ and Bernardo Bertolucci’s _Me and You_ (2012), follows a 65-year-old journalist and socialite – Tony Servillo’s Jep Gambardella – who has lived for nearly four decades in the Eternal City. Taking an early morning stroll along the Tiber, Jep recalls in voiceover how, arriving in Rome from Naples at the age of 26, he fell into ‘the vortex of high society’: ‘But I didn’t want to simply be a socialite. I wanted to become the king of socialites. And I succeeded. I didn’t just want to attend parties. I wanted the power to make them fail.’
 
@@ -20,6 +31,28 @@ Towards the end of _The Great Beauty_, Sorrentino has Jep spend time with two ve
 In a recent post on the _New Yorker_ blog, Adelaide Docx argues that ‘In Céline’s world, human suffering is on the same footing as human pleasure; there is no system of abstract truth to which one can appeal.’ She goes on to quote a line from _Journey to the End of the Night_ about finding solace in human contact. ‘There is something touching about this insight from one of literature’s most infamous misanthropes,’ Docx continues: ‘the only place where, finally, we might find shelter from our suffering is in company – among people.’ If Jep Gambardella – Sorrentino’s own misanthropic protagonist – has learned anything from four decades of the Roman sweet life, it seems to be precisely this.  
 **Pasquale Iannone, _Sight and Sound_, October 2013**
 <br><br><br>
+
+**SIGHT AND SOUND**<br>
+Never miss an issue with _Sight and Sound_, the BFI’s internationally renowned film magazine. Subscribe from just £25*<br>
+*Price based on a 6-month print subscription (UK only). More info: [**sightandsoundsubs.bfi.org.uk**](https://sightandsoundsubs.bfi.org.uk/subscribe)
+
+<img style="float: left;" src="/img/sight-and-sound.jpg" width="40%" height="40%"><br><br><br><br><br><br><br><br>
+
+**BFI SOUTHBANK**  
+Welcome to the home of great film and TV, with three cinemas and a studio, a world-class library, regular exhibitions and a pioneering Mediatheque with 1000s of free titles for you to explore. Browse special-edition merchandise in the BFI Shop.We&#39;re also pleased to offer you a unique new space, the BFI Riverfront – with unrivalled riverside views of Waterloo Bridge and beyond, a delicious seasonal menu, plus a stylish balcony bar for cocktails or special events. Come and enjoy a pre-cinema dinner or a drink on the balcony as the sun goes down.  
+
+**BFI PLAYER**  
+ We are always open online on BFI Player where you can watch the best new, cult &amp; classic cinema on demand. Showcasing hand-picked landmark British and independent titles, films are available to watch in three distinct ways: Subscription, Rentals &amp; Free to view.  
+
+See something different today on [**player.bfi.org.uk**](https://player.bfi.org.uk)  
+
+Join the BFI mailing list for regular programme updates. Not yet registered? Create a new account at [**www.bfi.org.uk/signup**](http://www.bfi.org.uk/signup)
+
+**Programme notes and credits compiled by Sight and Sound and the BFI Documentation Unit  
+Notes may be edited or abridged  
+Questions/comments? Contact the Programme Notes team by [email](mailto: prognotes@bfi.org.uk)**
+
+
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTEzNzM2NTc5ODldfQ==
 -->
